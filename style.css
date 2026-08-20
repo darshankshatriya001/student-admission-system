@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(-45deg, #1e3c72, #2a5298, #0f2027, #203a43);
+    background-size: 400% 400%;
+    animation: gradientBG 12s ease infinite;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+/* Animated Gradient */
+ @keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Floating Light Circles */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    z-index: 0;
+    animation: float 8s ease-in-out infinite;
+}
+
+body::before {
+    top: 10%;
+    left: 5%;
+}
+
+body::after {
+    bottom: 10%;
+    right: 5%;
+    animation-delay: 4s;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-30px); }
+}
+
+/* NAVBAR */
+ .navbar {
+    background: #0d1b3d;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    
+}
+
+.navbar h1 {
+    font-size: 18px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ffd700;
+}
+
+/* MAIN CARD */
+.container {
+    position: relative;
+z-index: 1;
+    background: white;
+    width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    margin: auto;
+    text-align: center;
+}
+
+.logo {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.college-name {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1e3c72;
+}
+
+.motto {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 25px;
+    font-style: italic;
+}
+
+/* BUTTONS */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    background: #1e3c72;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background: #16305d;
+    transform: scale(1.05);
+}
+
+.admin-btn {
+    background: #8B0000;
+}
+
+.admin-btn:hover {
+    background: #5c0000;
+}
+
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    color: white;
+    padding: 15px;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+/* RESPONSIVE 
+@media(max-width: 500px) {
+    .container {
+        width: 90%;
+    }
+}*/
